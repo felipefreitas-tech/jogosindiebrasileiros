@@ -225,3 +225,161 @@ body > a:first-child:focus {
         font-size: 0.9rem;
     }
 }
+
+/* Complementos do catálogo.
+   O visual principal vem do site.css original. */
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 15px;
+    padding: 18px;
+    margin-bottom: 20px;
+    background-color: #e7eee9;
+    border-radius: 8px;
+}
+
+.filtros > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1 1 200px;
+}
+
+.filtros label {
+    font-weight: bold;
+    color: #203b32;
+}
+
+.filtros input,
+.filtros select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #a7b9ae;
+    border-radius: 5px;
+    background-color: white;
+    font: inherit;
+}
+
+.favoritos-filtro {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 0;
+}
+
+.favoritos-filtro input {
+    width: auto;
+}
+
+.contador {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.resumo {
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: #e7eee9;
+    border-left: 4px solid #315b49;
+    border-radius: 5px;
+}
+
+.mensagem {
+    color: #8b2d2d;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.lista-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.cartao-jogo {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cartao-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.cartao-cabecalho h3 {
+    color: #315b49;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.ano-jogo {
+    color: #666;
+    font-weight: bold;
+}
+
+.categoria-jogo {
+    color: #315b49;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.detalhes-jogo {
+    margin-top: 12px;
+}
+
+.detalhes-jogo div {
+    margin-bottom: 7px;
+}
+
+.detalhes-jogo dt {
+    display: inline;
+    font-weight: bold;
+}
+
+.detalhes-jogo dd {
+    display: inline;
+    margin: 0;
+}
+
+.botao-favorito {
+    margin-top: 15px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 5px;
+    background-color: #315b49;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.botao-favorito:hover {
+    background-color: #203b32;
+}
+
+.filtros input:focus,
+.filtros select:focus,
+.botao-favorito:focus-visible {
+    outline: 2px solid #315b49;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .filtros {
+        padding: 14px;
+    }
+
+    .cartao-jogo {
+        padding: 16px;
+    }
+
+    .lista-jogos {
+        grid-template-columns: 1fr;
+    }
+}
