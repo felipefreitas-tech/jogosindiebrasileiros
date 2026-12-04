@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo dinâmico de jogos independentes brasileiros.">
+    <title>Catálogo de Jogos - Jogos Indies Brasileiros</title>
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="catalogo.css">
+    <script src="catalogo.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Jogos Indies Brasileiros</h1>
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="catalogo">
+        <section aria-labelledby="titulo-catalogo">
+            <h2 id="titulo-catalogo">Catálogo dinâmico</h2>
+            <p>Explore os jogos brasileiros, pesquise por nome, estúdio ou plataforma e organize os resultados.</p>
+
+            <form id="filtros" class="filtros">
+                <div>
+                    <label for="busca">Buscar jogo</label>
+                    <input type="search" id="busca" name="busca" placeholder="Nome, estúdio, tag ou plataforma">
+                </div>
+                <div>
+                    <label for="categoria">Categoria</label>
+                    <select id="categoria" name="categoria">
+                        <option value="">Todas as categorias</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="ordem">Ordenar por</label>
+                    <select id="ordem" name="ordem">
+                        <option value="nome">Nome (A–Z)</option>
+                        <option value="ano-crescente">Ano (mais antigo)</option>
+                        <option value="ano-decrescente">Ano (mais recente)</option>
+                    </select>
+                </div>
+                <label class="favoritos-filtro">
+                    <input type="checkbox" id="somente-favoritos" name="somenteFavoritos">
+                    Mostrar apenas favoritos
+                </label>
+            </form>
+
+            <p id="contador" class="contador" aria-live="polite">Carregando catálogo...</p>
+            <p id="resumo" class="resumo" aria-live="polite"></p>
+            <p id="mensagem" class="mensagem" role="status"></p>
+            <div id="lista" class="lista-jogos" aria-label="Lista de jogos"></div>
+        </section>
+    </main>
+
+    <template id="modelo-jogo">
+        <article class="cartao-jogo">
+            <div class="cartao-cabecalho">
+                <h3 class="nome-jogo"></h3>
+                <span class="ano-jogo"></span>
+            </div>
+            <p class="categoria-jogo"></p>
+            <p class="descricao-jogo"></p>
+            <dl class="detalhes-jogo">
+                <div><dt>Estúdio:</dt><dd class="estudio-jogo"></dd></div>
+                <div><dt>Cidade:</dt><dd class="cidade-jogo"></dd></div>
+                <div><dt>Plataformas:</dt><dd class="plataformas-jogo"></dd></div>
+                <div><dt>Tags:</dt><dd class="tags-jogo"></dd></div>
+            </dl>
+            <button type="button" class="botao-favorito" aria-pressed="false">☆ Favoritar</button>
+        </article>
+    </template>
+
+    <footer>
+        <p>Site desenvolvido para atividade de HTML e JavaScript.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "nome": "Amazônia",
+        "categoria": "Aventura",
+        "ano": 1983,
+        "brasileiro": true,
+        "plataformas": [
+            "MS-DOS",
+            "ZX Spectrum",
+            "Apple II"
+        ],
+        "tags": [
+            "texto",
+            "exploração",
+            "clássico"
+        ],
+        "estudio": {
+            "nome": "Renato Degiovani",
+            "cidade": "Brasil"
+        },
+        "descricao": "Aventura em texto sobre um explorador que precisa sobreviver na floresta amazônica."
+    },
+    {
+        "id": 2,
+        "nome": "Guimo",
+        "categoria": "Plataforma",
+        "ano": 1997,
+        "brasileiro": true,
+        "plataformas": [
+            "MS-DOS"
+        ],
+        "tags": [
+            "ação",
+            "plataforma",
+            "run-and-gun"
+        ],
+        "estudio": {
+            "nome": "Southlogic Studios",
+            "cidade": "Porto Alegre"
+        },
+        "descricao": "Um sentinela alienígena precisa proteger o mundo de Bitland."
+    },
+    {
+        "id": 3,
+        "nome": "Outlive",
+        "categoria": "Estratégia",
+        "ano": 2000,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows"
+        ],
+        "tags": [
+            "estratégia em tempo real",
+            "ficção científica",
+            "gestão"
+        ],
+        "estudio": {
+            "nome": "Continuum Entertainment",
+            "cidade": "Curitiba"
+        },
+        "descricao": "Jogo de estratégia em tempo real com construção de bases, recursos e tropas."
+    },
+    {
+        "id": 4,
+        "nome": "Horizon Chase",
+        "categoria": "Corrida",
+        "ano": 2015,
+        "brasileiro": true,
+        "plataformas": [
+            "Android",
+            "iOS",
+            "Windows",
+            "PlayStation",
+            "Xbox",
+            "Nintendo Switch"
+        ],
+        "tags": [
+            "corrida",
+            "arcade",
+            "retrô"
+        ],
+        "estudio": {
+            "nome": "Aquiris Game Studio",
+            "cidade": "Porto Alegre"
+        },
+        "descricao": "Jogo de corrida arcade inspirado nos clássicos dos anos 1980 e 1990."
+    },
+    {
+        "id": 5,
+        "nome": "Toren",
+        "categoria": "Aventura",
+        "ano": 2015,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows",
+            "PlayStation 4"
+        ],
+        "tags": [
+            "exploração",
+            "quebra-cabeças",
+            "fantasia"
+        ],
+        "estudio": {
+            "nome": "Swordtales",
+            "cidade": "Porto Alegre"
+        },
+        "descricao": "Acompanhe Moonchild em uma jornada por uma torre misteriosa."
+    },
+    {
+        "id": 6,
+        "nome": "A Lenda do Herói",
+        "categoria": "Aventura",
+        "ano": 2016,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows"
+        ],
+        "tags": [
+            "plataforma",
+            "música",
+            "humor"
+        ],
+        "estudio": {
+            "nome": "Dumativa",
+            "cidade": "Brasil"
+        },
+        "descricao": "Aventura de plataforma em que a música acompanha e comenta as ações do herói."
+    },
+    {
+        "id": 7,
+        "nome": "Dandara",
+        "categoria": "Ação",
+        "ano": 2018,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows",
+            "PlayStation",
+            "Xbox",
+            "Nintendo Switch",
+            "Android",
+            "iOS"
+        ],
+        "tags": [
+            "metroidvania",
+            "exploração",
+            "pixel art"
+        ],
+        "estudio": {
+            "nome": "Long Hat House",
+            "cidade": "Belo Horizonte"
+        },
+        "descricao": "Metroidvania em que a personagem se movimenta saltando entre superfícies."
+    },
+    {
+        "id": 8,
+        "nome": "Unsighted",
+        "categoria": "Ação",
+        "ano": 2021,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows",
+            "PlayStation",
+            "Xbox",
+            "Nintendo Switch"
+        ],
+        "tags": [
+            "RPG",
+            "exploração",
+            "pixel art"
+        ],
+        "estudio": {
+            "nome": "Studio Pixel Punk",
+            "cidade": "Brasil"
+        },
+        "descricao": "Ação e exploração em uma cidade habitada por androides, com escolhas ligadas ao tempo."
+    },
+    {
+        "id": 9,
+        "nome": "Dodgeball Academia",
+        "categoria": "Esporte",
+        "ano": 2021,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows",
+            "PlayStation",
+            "Xbox",
+            "Nintendo Switch"
+        ],
+        "tags": [
+            "esporte",
+            "RPG",
+            "comédia"
+        ],
+        "estudio": {
+            "nome": "Pocket Trap",
+            "cidade": "Brasil"
+        },
+        "descricao": "RPG esportivo em que o jogador acompanha Otto em uma academia de queimada."
+    },
+    {
+        "id": 10,
+        "nome": "No Place for Bravery",
+        "categoria": "Ação",
+        "ano": 2022,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows",
+            "Nintendo Switch"
+        ],
+        "tags": [
+            "RPG",
+            "combate",
+            "pixel art"
+        ],
+        "estudio": {
+            "nome": "Glitch Factory",
+            "cidade": "Brasília"
+        },
+        "descricao": "RPG de ação sobre Thorn, um guerreiro em busca da filha desaparecida."
+    },
+    {
+        "id": 11,
+        "nome": "Enigma do Medo",
+        "categoria": "Terror",
+        "ano": 2024,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows"
+        ],
+        "tags": [
+            "investigação",
+            "terror",
+            "quebra-cabeças"
+        ],
+        "estudio": {
+            "nome": "Dumativa e Cellbit",
+            "cidade": "Brasil"
+        },
+        "descricao": "Aventura de investigação paranormal com exploração, pistas e quebra-cabeças."
+    },
+    {
+        "id": 12,
+        "nome": "Mineirinho Ultra Adventures",
+        "categoria": "Plataforma",
+        "ano": 2017,
+        "brasileiro": true,
+        "plataformas": [
+            "Windows"
+        ],
+        "tags": [
+            "plataforma",
+            "humor",
+            "3D"
+        ],
+        "estudio": {
+            "nome": "Manic Mind Game Lab",
+            "cidade": "Brasil"
+        },
+        "descricao": "Jogo de plataforma 3D conhecido pelo humor e pelos desafios caóticos."
+    }
+]
